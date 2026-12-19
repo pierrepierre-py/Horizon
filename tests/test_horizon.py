@@ -92,6 +92,8 @@ class DrawTests(unittest.TestCase):
         self.assertGreater(app.canvas.create_polygon.call_count, 0)
         self.assertGreater(app.canvas.create_line.call_count, 0)
         self.assertGreater(app.canvas.create_text.call_count, 0)
+        for call in app.canvas.create_line.call_args_list:
+            self.assertNotIn("joint", call.kwargs)
 
 
 if __name__ == "__main__":

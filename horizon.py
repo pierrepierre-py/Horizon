@@ -324,8 +324,8 @@ class HorizonApp:
                 (center[0] + direction * radius * 0.17, wing_y),
                 (center[0] + direction * radius * 0.07, wing_y),
             ]
-            self.canvas.create_line(flatten(points), fill="#111820", width=9, joint="curve")
-            self.canvas.create_line(flatten(points), fill="#ffd166", width=4, joint="curve")
+            self.canvas.create_line(flatten(points), fill="#111820", width=9)
+            self.canvas.create_line(flatten(points), fill="#ffd166", width=4)
         self.canvas.create_oval(
             center[0] - 5,
             center[1] - 5,
